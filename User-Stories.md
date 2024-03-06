@@ -20,6 +20,8 @@
 | US16 | As a user, I want to add friends to my account.                                                | 5      |          | 2024/03/03 |
 | US17 | As a user, I want to share my to-do lists with my friends.                                     | 5      |          | 2024/03/03 |
 | US18 | As a user, I want to be able to collaborate on shared to-do lists with my friends.             | 5      |          | 2024/03/03 |
+| US19 | As a user, I want to see fireworks when I click a checkbox.                                    | 3      |          | 2024/03/05 |
+| US18 | As a user, I want to set if I want to set fireworks options in the settings.                   | 3      |          | 2024/03/05 |
 
 # Sprint 1
 
